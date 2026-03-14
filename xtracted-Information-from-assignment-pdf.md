@@ -8,7 +8,7 @@ Cover Page – The Tension between Ethics and Business in AI
 Table of Contents
 1.	Required.
 
-Executive Summary (2-3 paragraph)
+Executive Summary (2 paragraph)
 1.	Summarize the topic: AI Ethic vs principles vs business pressures.
 2.	Summarize findings: example of conflicts, analysis, and recommendations
 
