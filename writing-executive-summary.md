@@ -9,6 +9,8 @@ Besides, this research is to reveal conflict in which ethical principle is sidel
 
 
 Reference
+
 Australian Government. (2019). Australia’s AI ethics principles. Department of Industry, Science, Energy and Resources. https://www.industry.gov.au/publications/australias-ai-ethics-principles (industry.gov.au in Bing)
+
 Hagendorff, T. (2020). The ethics of AI ethics: An evaluation of guidelines. Minds and Machines, 30(1), 99–120. https://doi.org/10.1007/s11023-020-09517-8 (doi.org in Bing
 
