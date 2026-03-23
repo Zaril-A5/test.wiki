@@ -38,6 +38,26 @@ Moreover, speed to market is another strong force that cause tension to arise be
 
 Dzandu et al. (2025) systematically reviewed an AI harm and found that an accountability has been “an afterthought relative to the rapid adoption of AI” which means organizations prioritize adoption and efficiency over responsibility that make accountability as a reactive measure rather than a proactive measure. So, when competitors are releasing AI products, organizations feel that they must follow the trend even the ethical value is not there. Also, without a supportive culture, company only adopt to Ai symbolically while their real focus remains on gaining profit or winning market share (Culbertson, 2025). For instance, this created a bias toward profit and speed that in result leaving ethical principles as optional rather than the main requirements.
 
+4.0 Case Studies of Conflict
+
+The tension between ethical principles and business incentives is not just theoretical, but instead, it also happened in real world where incidents occur that involving employees and organization. By looking at these cases, we can see some common pattern such as power imbalances, lack of transparency and the prioritization of profit by business industry which often lacks safety.
+
+4.1 Google and the Dismissal of Timnit Gebru
+
+One of the most visible conflicts occurred at Google was when Ai ethic researcher Dr. Timnit Gebru was dismissed after co-authoring a paper that is critical of large language models. Ryan et al. (2024) describe on how Gebru and her colleague Margaret Mitchell led their company’s AI ethics division but faces pushback when their research showed multiple risks such as environmental cost and bias among certain race of people. The company also deemed the paper written by Gebru and gave her an ultimatum to withdraw it or else, her name will be removed (Ryan et al., 2024). While on Gebru and many AI community side, they saw these as an attempt to stifle criticism. These incidents sent a strong message that “insiders who are forthright in studying social harms do so at the risk or exile” (Ryan et al., 2024, quoting Simonite). Thus, this case shows and illustrate on how business interests can override employee ethical concerns, especially when the research threatens the company’s commercial products.
+
+4.2 OpenAI and Antrophic Employee Letter
+
+In June 2024, there are a group of current and former employee that is from OpenAI, Antrophic and Google DeepMind signed an open letter warning that AI companies have too great financial incentives to avoid effective self-regulating oversight (Hemphill, 2025). Hemphill (2025) also notes that most employees feared of retaliation for raising safety concerns while some are reported being threatened with equity clawbacks if they somehow signed a nondisparagement agreements. The letter called for a stronger whistleblower protection and argues that even corporate governance structure along cannot guaranteed or promise the development of a responsible AI. This case proves how even a well-intentioned employees can do nothing but remain silent by the same profit motives that moves the industry.
+
+4.3 New York City’s AI Chatbot Failure
+
+A public-sector example comes from New York City which launched an AI chatbot to help small business owners with their regulatory tasks daily. Isik and Goswami (2025) report that the chatbot somehow began giving a false or misleading advice that includes suggestion in which results in regulatory violations. The city had adopted ethical principles, accountability, fairness and transparency but lacked the oversight and deployment process that results in harm. The incident became a talk among people on how even a well-framed principles were failed when important factors like organizational strategy and accountability are missing.
+
+4.4 Common Patterns Across Cases
+
+Among these cases, there are multiple themes that was emerged and showing a similar pattern. For Ryan et al. (2024), he identified that power asymmetries, mistrust, and lack of transparency as recurring tensions. Meanwhile, Hemphill (2025) points to the suppression of internal critics that is through contractual clauses. Next, Isik and Goswami (2025) highlight that the disconnect between stated values and actual processes that shows many institutions often fail to reflect the ideal in daily practices that create a form of organizational hipocrisy. Moreover, Dzandu et al. (2025) argue that accountability is often treated as a secondary concern that is introduced only after problems arise rather than being embedded from the start in practice. In contrast, Culbertson (2025) emphasize that the prevailing organizational culture whether it prioritizes speed over safety that in result shapes the extent to which ethical principles are genuinely practiced among scholar and organization specifically in AI field. With all taken together, these findings shows that ethical challenges in organizations are rarely isolated incidents but interconnected pattern exist and it’s rooted in culture, power and accountability.
+
 Reference
 
 Australian Government. (2019). Australia’s AI ethics principles. Department of Industry, Science, Energy and Resources. https://www.industry.gov.au/publications/australias-ai-ethics-principles 
