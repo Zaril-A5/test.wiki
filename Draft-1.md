@@ -5,7 +5,6 @@ Artificial Intelligence is now known worldwide after the launch of ChatGpt, but 
 Besides, this research is to reveal conflict in which ethical principle is sidelined all for business goals whether it is short-term goals or long-term goals. The findings show that companies sometimes rush AI adoption just for market advantage where sometimes it even means ignoring fairness or transparency. Hence, competitive pressure and lack of strong enforcement are the cause for this tension to present. If this continues and not prevented now, the long-term risk like losing public trust and damaging sustainability of AI adoption will come to reality. Thus, by adding ethical principles into industries allow organization to balance innovation with responsibility, complete trust, relevance and sustainable growth in AI field.
 
 Main Report (2500 – 3000 words)
-
 Introduction
 
 Artificial Intelligence (AI) has moved from a niche research field into a technology in which used almost by everyone in many industries which shape the way industries moved for the past few years on all over the world. The launch of ChatGPT in 2022 has increased the awareness of public but the development has started decades earlier. As AI system involved in decision making and social life, it is important that ethical frameworks of AI to be taken seriously. Australia’ s Ai Ethics Principles emphasizes value such as fairness, transparency, human centered design and accountability (Australian Government, 2019). In addition, Hagendorff (2020) critically evaluates global AI ethics guidelines where he identified both its limitations in practice and strengths. Both of these sources highlight the importance of ethics to be adopted in AI integration where they also reveal the challenges of aligning ethical responsibility with business industries. 
@@ -14,10 +13,44 @@ The main issues addressed in this report is the tension between ethical responsi
 
 To investigate this issue, a combined literature review of scholarly and industry sources is required to create a good research report. Hence, allowing a systematic exploration of how does ethical principles are applied or neglected in real world context. Besides, this research is narrowed into practical conflict of AI in industrial adaptation where it often clashes with ethical standards. By looking deeper at these tensions, the report aims to provide insights into why they persist and propose strategies to balance the innovation and strategy at the same time.
 
+Findings and Analysis 
+
+2.0	Ethical Principle of AI: From Frameworks to Organization Reality
+
+As stated in the introduction, a high-level ethical framework such as Australia’s AI ethics Principles stated important things in AI ethic that include fairness, transparency, and accountability (Australian Government, 2019). However, some organizations are unable to translate these principles into consistent organizational practice. The literature shows that the primary barrier is not a lack of awareness but instead, a complex culture problem, structural and strategic factors in business.
+The research by Culbertson (2025) finds that the adoption of ethical AI is fundamentally a “cultural challenge” rather than a simple complex exercise. Meanwhile for another example of framework like Theory of Planned Behaviour and Rogers’ Diffusion of Innovations, Culbertson argues that an organization’s internal norms, values and also leadership are important where it is critical determinants of whether ethical principles are genuinely embedded or merely adopted.  
+
+Besides, at MIT Sloan, Isik and Goswami (2025) identified that the gap between principle and practice is further illuminated by the concept of the “strategy gap”. Both of them found that a responsible ai (RAI) efforts are too often “located within compliance, privacy, or risk departments where functions that tend to operate downstream from product and business decisions” (Isik & Goswami, 2025). This means that RAI efforts are lack on direct influence specifically for product development which leave ethical considerations sidelined until after critical business are made.
+
+Moreover, the academic analysis by Ryan et al. (2024) of conflicts within la large company reveals that there is a skepticism among practitioners about the authenticity of corporate ethics initiative. Their literature review found out that many articles implied that the adoption of AI ethics within organizations is often lead by the economic fund to do so like to secure funds or because regulation requires it. In a nutshell, while ethical principles provide the necessary guideline for a responsible AI, the organization culture still determine whether these guidelines did translate into meaningful action in which beneficial for them. 
+
+3.0 Business Drivers: Profit, Speed and Competitive Advantage
+
+While ethical principles set are ideal, most of real-world business will pull in the different direction. This is because organizations aim were to deliver profit, move fast along with technologies and beat competitors at the same time. These are then clashed with fairness, transparency, and accountability which create the central tension in this research report.
+
+<img width="940" height="628" alt="image" src="https://github.com/user-attachments/assets/98fb8d16-f628-47ce-b01e-a2a90d746885" />
+ 
+Table 1, Ethical Implementations of Business in AI Development
+
+Besides, the primary motive of having a business is to have as much profit as possible. Ryan et al. (2024) found that many AI ethics effort within some companies are driven by the economic incentives or because regulations require it. In their workshops, some participants noted that organizations only think about what is legal even when some obviously disobey ethical issues. Plus, one participant stated that five or six big tech companies manipulate their users through ad-driven system which place profit above individual anatomy (Ryan et al., 2024). Meanwhile another researcher like Hemphill (2025) stated that the employees of large AI firms fear retaliations as they speak out as business interests often override safety concerns.
+
+Moreover, speed to market is another strong force that cause tension to arise between business in AI and ethics. Isik and Goswami (2025) describe on how AI practitioners are still rewarded for shipping the model and that ethical reflection is seen as a speed bump. The rush in creating AI model or agent often leads to shortcut where as shown in their case of the New York City chatbot that gave misleading regulatory advice because oversight had not kept pace with deployment. Ryan et al. (2024) also captured the pressure where junior developers are told to work in a fast and bad way with ethics and quality often left behind.
+
+Dzandu et al. (2025) systematically reviewed an AI harm and found that an accountability has been “an afterthought relative to the rapid adoption of AI” which means organizations prioritize adoption and efficiency over responsibility that make accountability as a reactive measure rather than a proactive measure. So, when competitors are releasing AI products, organizations feel that they must follow the trend even the ethical value is not there. Also, without a supportive culture, company only adopt to Ai symbolically while their real focus remains on gaining profit or winning market share (Culbertson, 2025). For instance, this created a bias toward profit and speed that in result leaving ethical principles as optional rather than the main requirements.
 
 Reference
 
-Australian Government. (2019). Australia’s AI ethics principles. Department of Industry, Science, Energy and Resources. https://www.industry.gov.au/publications/australias-ai-ethics-principles (industry.gov.au in Bing)
+Australian Government. (2019). Australia’s AI ethics principles. Department of Industry, Science, Energy and Resources. https://www.industry.gov.au/publications/australias-ai-ethics-principles 
 
-Hagendorff, T. (2020). The ethics of AI ethics: An evaluation of guidelines. Minds and Machines, 30(1), 99–120. https://doi.org/10.1007/s11023-020-09517-8 (doi.org in Bing
+Hagendorff, T. (2020). The ethics of AI ethics: An evaluation of guidelines. Minds and Machines, 30(1), 99–120. https://doi.org/10.1007/s11023-020-09517-8
+
+Culbertson, S. (2025). How does organizational culture influence the adoption of ethical AI practices across sectors. Muma Business Review, 9, 193–210. https://www.informingscience.org/Publications/5659
+
+Dzandu, M., Asiedu, S., Pathak, B., & De Cesare, S. (2025). Artificial intelligence harm and accountability by businesses: A systematic literature review. In Proceedings of the 27th International Conference on Enterprise Information Systems (pp. 1012–1019). https://uwe-repository.worktribe.com/output/13933614/
+
+Hemphill, T. A. (2025). Advanced artificial intelligence at a corporate responsibility crossroads: Employees as risk management advocates. Journal of Ethics in Entrepreneurship and Technology, 5(1), 40–46. https://www.emerald.com/jeet/article/5/1/40/1252096/
+
+Isık, O., & Goswami, A. (2025, October 30). The three obstacles slowing responsible AI. MIT Sloan Management Review India. https://mitsloanindia.com/article/the-three-obstacles-slowing-responsible-ai/
+
+Ryan, M., Christodoulou, E., Antoniou, J., & Iordanou, K. (2024). An AI ethics ‘David and Goliath’: Value conflicts between large tech companies and their employees. AI & Society, 39, 557–572. https://doi.org/10.1007/s00146-022-01430-1
 
